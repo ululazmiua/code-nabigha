@@ -1,0 +1,2 @@
+def gergaji():
+    print("gergaji")

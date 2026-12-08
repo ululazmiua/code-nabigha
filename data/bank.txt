@@ -1,0 +1,5 @@
+data baru 1
+data baru 2
+data baru 3
+data baru 4
+data baru 5
